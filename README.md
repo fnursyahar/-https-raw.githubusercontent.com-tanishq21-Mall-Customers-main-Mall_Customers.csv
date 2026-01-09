@@ -1,0 +1,1 @@
+# -https-raw.githubusercontent.com-tanishq21-Mall-Customers-main-Mall_Customers.csv
